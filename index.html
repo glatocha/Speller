@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Speller</title>
+  </head>
+  <body>
+    <form action="submit">
+      <div>
+        <label for="type">Select spelling type:</label>
+        <select name="type" id="type">
+          <option value="USMilitary">USMilitary</option>
+          <option value="PLNames">Polish</option>
+          <option value="ENNames">English</option>
+        </select>
+      </div>
+      <div>
+        <label for="word">Phrase to spell:</label>
+        <input type="text" id="word" placeholder="" />
+        <!-- <button id="submitBtn" type="submit">Spell...</button> -->
+      </div>
+    </form>
+    <p id="errorText" class="error hidden">Input field can not be empty!!</p>
+
+    <output id="output"> </output>
+
+    <script src="USMilitary.js"></script>
+    <script src="ENNames.js"></script>
+    <script src="PLNames.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
